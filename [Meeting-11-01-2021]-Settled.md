@@ -20,6 +20,95 @@
 - React
   - Med PWA
 
+### Voter features
+
+- Cast vote
+- Use websockets for realtime
+- Login / authenticate using different options
+  - No registration!
+  - By link and token
+  - QR code
+  - Code (token?)
+  - Phone number?
+- See results of each vote if enabled by vote caster
+- Can close and open app and persist session :D
+- Must not get timed out after X seconds :D
+
+### Admin panel features
+
+- Create new vote session
+  - Push vote to voters
+    - Multiple or single
+  - Create new vote
+    - Types:
+      - One vote on subject
+      - Rankings
+      - Multiple choice
+  - Multiple votes in a vote session
+    - Each vote can be differtent type ^
+- Invites / joining
+  - Invite people by email
+  - Invite by SMS
+  - Share link
+  - Can be password or non password protected
+  - Scan QR code
+  - By code
+- See casted votes results
+  - Create PDF export
+  - Mail result
+  - CSV
+- See current vote results in real time
+  - WebSocket for realtime
+  - Graphs?
+  - Broadcast results?
+- Login / Logout
+- Profile
+  - Change pw
+  - Change email
+
+### Vote features
+
+- Title
+- Description
+  - Optional?
+- Image
+  - Optional?
+- Vote blank
+- Vote type
+- Easy to understand what is voted on
+
+### Vote session features
+
+- Title
+- Description
+- List of questions
+- Number of questions
+- Progress bar of questions
+  - Optional?
+- Push vote to voters
+  - Multiple or single
+- View results
+- Show statistics of session
+  - Connected users
+- Due time
+- Default answer if due time expired
+
+### System features
+
+- Untracable votes
+- Validated/verified users
+- Multiple login services
+  - Google
+  - Facebook
+  - Feide
+  - Vipps
+- Localization language
+  - Norwegian
+  - English
+- Theming after users desire
+  - Logo
+  - Color
+
 # Arbeid
 
 - Timeplan/møtetid
