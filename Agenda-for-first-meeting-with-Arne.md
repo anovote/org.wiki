@@ -1,0 +1,5 @@
+# Agenda
+* TDD
+* Project structure
+* Frontend - app, web, PWA, flutter, react
+* Plan specifications
