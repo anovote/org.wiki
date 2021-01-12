@@ -1,3 +1,3 @@
 Welcome to the wiki wiki!
 
-[Meetings](/meetings/test.md)
+[Meetings](https://github.com/anovote/wiki/blob/main/meetings)
