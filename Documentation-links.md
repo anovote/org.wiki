@@ -15,3 +15,7 @@ This document contains links to documentations for software and libraries used/i
 ## Azure
 
 [Deploy Deno apps on Azure app service](https://docs.microsoft.com/en-us/azure/developer/javascript/tutorial/deploy-deno-app-azure-app-service-azure-cli)
+
+## Github
+### SCRUM
+https://github.com/jvandemo/github-scrum-workflow
