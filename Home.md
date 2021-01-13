@@ -14,3 +14,4 @@
 ## Overall project files
 
 - [Requirement Specification](https://github.com/anovote/wiki/wiki/Requirement-specification)
+- [Terminology used for Anovote](https://github.com/anovote/wiki/wiki/Terminology)
