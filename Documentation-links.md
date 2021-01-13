@@ -19,9 +19,11 @@ This document contains links to documentation for software and libraries used/in
 
 ### GitFlow
 
+[GitFlow install](https://github.com/nvie/gitflow/wiki/Installation)
+
 [GitFlow introduction](https://jeffkreeftmeijer.com/git-flow/)
 
-[GitFlow install](https://github.com/nvie/gitflow/wiki/Installation)
+[GitFlow autocompletion](https://raw.githubusercontent.com/bobthecow/git-flow-completion/master/git-flow-completion.zsh)
 
 ### SCRUM
 
