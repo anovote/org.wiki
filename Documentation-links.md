@@ -9,6 +9,12 @@ This document contains links to documentation for software and libraries used/in
 
 [Deploy Deno apps on Azure app service](https://docs.microsoft.com/en-us/azure/developer/javascript/tutorial/deploy-deno-app-azure-app-service-azure-cli)
 
+## Deno
+
+[Deno](https://deno.land/)
+
+[Deno manual](https://deno.land/manual)
+
 ## Github
 
 ### GitFlow
