@@ -1,5 +1,5 @@
 # Documentation for software & libraries
-This document contains links to documentations for software and libraries used/intended to be used in the Anovote project
+This document contains links to documentation for software and libraries used/intended to be used in the Anovote project
 
 ## Architecture
 - [Understanding React MVC](https://medium.com/createdd-notes/understanding-mvc-architecture-with-react-6cd38e91fefd)
@@ -10,5 +10,13 @@ This document contains links to documentations for software and libraries used/i
 [Deploy Deno apps on Azure app service](https://docs.microsoft.com/en-us/azure/developer/javascript/tutorial/deploy-deno-app-azure-app-service-azure-cli)
 
 ## Github
+
+### GitFlow
+
+[GitFlow introduction](https://jeffkreeftmeijer.com/git-flow/)
+
+[GitFlow install](https://github.com/nvie/gitflow/wiki/Installation)
+
 ### SCRUM
+
 https://github.com/jvandemo/github-scrum-workflow
