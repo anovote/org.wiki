@@ -10,6 +10,7 @@
 
 ## Project Documentation
 
+- [Signed Group Agreement](https://github.com/anovote/wiki/blob/main/documents/Project%20agreement%20Anovote%20SIGNED.pdf)
 - [Requirement Specification](https://github.com/anovote/wiki/wiki/Requirement-specification)
 - [Terminology used for Anovote](https://github.com/anovote/wiki/wiki/Terminology)
 
