@@ -16,6 +16,9 @@ This document contains links to documentation for software and libraries used/in
 - [Deno](https://deno.land/)
 - [Deno manual](https://deno.land/manual)
 
+## UML
+- [What is "Use case diagram"](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/)
+
 ## Github
 
 ### GitFlow
