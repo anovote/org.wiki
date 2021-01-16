@@ -21,6 +21,10 @@ This document contains links to documentation for software and libraries used/in
 
 ## Github
 
+## Actions
+
+- [Action CI/CD - YouTube](https://www.youtube.com/watch?v=0ahRkhrOePo&ab_channel=GitHub)
+
 ### GitFlow
 
 - [GitFlow install](https://github.com/nvie/gitflow/wiki/Installation)
