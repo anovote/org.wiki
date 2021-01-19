@@ -1,3 +1,5 @@
+> Illustration for election term/app terms [See illustration here](https://github.com/anovote/wiki/blob/main/documents/app-terms-election.png)
+
 | Term            | Norwegian term         | Description                                                  |
 | --------------- | ---------------------- | ------------------------------------------------------------ |
 | Ballot          | Valg kort              | A series of candidates which can be chosen by a voter the voter. |
