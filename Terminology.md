@@ -1,7 +1,9 @@
-| Term             | Norwegian term | Description                                                  |
-| ---------------- | -------------- | ------------------------------------------------------------ |
-| Vote             | Stemme | A series of choices which can be choosen by a voter           |
-| Vote session     | Stemme sesjon | A series of votes, structured and organized by a voting organizer      |
-| Voter             | Stemmer | A person which can participate in a voting session           |
-| Vote organizer | Avstemningsansvarlig | A person/organization which can create, manage and hold a voting session |
-| Eligible voters | Stemmeberettige | A person that is eligible to vote on a particular election |
+| Term            | Norwegian term         | Description                                                  |
+| --------------- | ---------------------- | ------------------------------------------------------------ |
+| Ballot          | Valg kort              | A series of candidates which can be chosen by a voter the voter. |
+| Election        | Avstemmning            | A series of ballots, structured and organized by a voting organizer |
+| Voter           | Avstemmer              | A person which can participate in an election                |
+| Vote organizer  | Avstemningsorganisator | A person/organization which can create, manage and hold an election |
+| Eligible voters | Stemmeberettige        | A person that is eligible to vote on a particular election   |
+| Vote            | Stemme                 | A completed and sent in ballot                               |
+| Candidate       | Kandidat               | One of several possible choices given during a ballot        |
