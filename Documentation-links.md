@@ -33,6 +33,9 @@ This document contains links to documentation for software and libraries used/in
 
 ## Other
 
+### Typescript
+- [Typescript handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
+
 ### UML
 - [What is "Use case diagram"](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/)
 
