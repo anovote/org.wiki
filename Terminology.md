@@ -1,4 +1,4 @@
-> Illustration for election term/app terms [See illustration here](https://github.com/anovote/wiki/blob/main/documents/app-terms-election.png)
+> Illustration for election term/app terms [See illustration here](https://github.com/anovote/org/blob/main/diagrams/election-terms.png)
 
 | Term            | Norwegian term         | Description                                                  |
 | --------------- | ---------------------- | ------------------------------------------------------------ |
