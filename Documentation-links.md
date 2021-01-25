@@ -10,7 +10,7 @@ This document contains links to documentation for software and libraries used/in
 - https://jestjs.io/
 
 #### testing with react
-- organizing tests: https://medium.com/@JeffLombardJr/organizing-tests-in-jest-17fc431ff850
+- [organizing tests](https://medium.com/@JeffLombardJr/organizing-tests-in-jest-17fc431ff850)
 
 
 ### Accessibility
@@ -33,6 +33,8 @@ This document contains links to documentation for software and libraries used/in
 - [Deno manual](https://deno.land/manual)
 
 ## Infrastructure
+### Docker
+- [Docker for production](https://mherman.org/blog/dockerizing-a-react-app/)
 
 ### Architecture
 - 
