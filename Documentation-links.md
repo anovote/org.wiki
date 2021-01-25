@@ -19,6 +19,7 @@ This document contains links to documentation for software and libraries used/in
 - [Configure guide for ESlint and prettier](https://morioh.com/p/5fd9a1794ed3)
 - [LEARN TO CONFIGURE ESLINT AND PRETTIER IN REACT](https://www.imaginarycloud.com/blog/how-to-configure-eslint-prettier-in-react/)
 - [Setting up ESLint in React](https://medium.com/@RossWhitehouse/setting-up-eslint-in-react-c20015ef35f7)
+- [Using ESLint and Prettier in a TypeScript Project](https://www.robertcooper.me/using-eslint-and-prettier-in-a-typescript-project)
 
 ## Backend
 
