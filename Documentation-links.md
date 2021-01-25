@@ -9,6 +9,10 @@ This document contains links to documentation for software and libraries used/in
 ### Testing
 - https://jestjs.io/
 
+#### testing with react
+- organizing tests: https://medium.com/@JeffLombardJr/organizing-tests-in-jest-17fc431ff850
+
+
 ### Accessibility
 - [Norwegian law for accessibility of applications](https://www.uutilsynet.no/wcag-standarden/nettsteder/711)
 
