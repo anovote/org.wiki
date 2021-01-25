@@ -15,6 +15,8 @@ This document contains links to documentation for software and libraries used/in
 ### Architecture
 - [Understanding React MVC](https://medium.com/createdd-notes/understanding-mvc-architecture-with-react-6cd38e91fefd)
 
+### ESlint & Prettier
+- [Configure guide for ESlint and prettier](https://morioh.com/p/5fd9a1794ed3)
 ## Backend
 
 ### Deno
