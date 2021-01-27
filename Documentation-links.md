@@ -56,6 +56,7 @@ This document contains links to documentation for software and libraries used/in
 #### Actions
 
 - [Action CI/CD - YouTube](https://www.youtube.com/watch?v=0ahRkhrOePo&ab_channel=GitHub)
+- [Run Actions localy](https://github.com/nektos/act)
 
 #### GitFlow
 
