@@ -28,6 +28,9 @@ This document contains links to documentation for software and libraries used/in
 - [Setting up ESLint in React](https://medium.com/@RossWhitehouse/setting-up-eslint-in-react-c20015ef35f7)
 - [Using ESLint and Prettier in a TypeScript Project](https://www.robertcooper.me/using-eslint-and-prettier-in-a-typescript-project)
 
+### PWA
+- [Setting up PWA with create ](https://blog.logrocket.com/setting-up-a-pwa-with-service-workers-and-create-react-app/)
+
 ## Backend
 
 ### Deno
