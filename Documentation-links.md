@@ -75,3 +75,7 @@ This document contains links to documentation for software and libraries used/in
 
 - [Atlassin agile](https://www.atlassian.com/agile/project-management)
 - [GitHub scrum workflow](https://github.com/jvandemo/github-scrum-workflow)
+
+## VS Code
+### Debugging
+- [Debugging node inside Docker](https://mitsuhideohi.medium.com/debugging-uncompiled-typescript-code-running-on-a-docker-container-213418ab2b1f)
